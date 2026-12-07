@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --framly-primary: #00A859;
+    --framly-primary-dark: #008F4B;
+    --framly-primary-light: #E8F7EF;
+    --framly-accent: #FFC107;
+    --framly-accent-light: #FFF8E1;
+    --framly-bg: #FFFFFF;
+    --framly-surface: #F7F8FA;
+    --framly-border: #E5E7EB;
+    --framly-text: #111827;
+    --framly-text-muted: #6B7280;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
